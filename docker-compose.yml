@@ -1,0 +1,23 @@
+version: '3.8'
+services:
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: mini_erp
+    ports:
+      - '5432:5432'
+    volumes:
+      - db-data:/var/lib/postgresql/data
+  server:
+    build: .
+    environment:
+      DATABASE_URL: postgres://postgres:password@db:5432/mini_erp
+      JWT_SECRET: supersecret
+    ports:
+      - '5000:5000'
+    depends_on:
+      - db
+volumes:
+  db-data:

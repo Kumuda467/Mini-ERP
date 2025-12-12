@@ -1,0 +1,38 @@
+{
+  "name": "mini-erp-server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js",
+    "migrate": "node ./scripts/migrate.js",
+    "seed": "node ./scripts/seed.js",
+    "smoke": "node ./scripts/smokeTest.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.0",
+    "swagger-ui-express": "^4.6.2",
+    "yamljs": "^0.3.0",
+    "pg": "^8.10.0",
+    "sqlite3": "^5.1.6",
+    "knex": "^2.4.2"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "nodemon": "^2.0.22",
+    "supertest": "^6.3.3"
+  }
+  ,
+    "pg": "^8.10.0",
+    "sqlite3": "^5.1.6",
+    "knex": "^2.4.2",
+    "swagger-ui-express": "^4.6.3",
+    "yamljs": "^0.3.0"
+    "testTimeout": 20000
+  }
+}
